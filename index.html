@@ -69,6 +69,9 @@ td.dir-size{color:#999}
 /* Status bar */
 .statusbar{display:flex;justify-content:space-between;padding:4px 12px;background:linear-gradient(#fafafa,#e8e8e8);border-top:1px solid #c0c0c0;font-size:12px;color:#555}
 .statusbar .right{color:#888}
+/* Footer */
+.footer{display:flex;align-items:center;justify-content:center;padding:4px 12px;background:#f7f7f7;border-top:1px solid #e0e0e0}
+.footer img{height:20px;display:block}
 /* Responsive */
 @media(max-width:640px){
   .toolbar{flex-direction:column;align-items:stretch;gap:6px;padding:8px}
@@ -129,6 +132,12 @@ td.dir-size{color:#999}
     <span id="statusLeft">就绪</span>
     <span class="right" id="statusRight"></span>
   </div>
+
+  <footer class="footer">
+    <a href="https://hits.sh/files.xanyi.eu.org/" target="_blank" rel="noopener">
+      <img alt="Hits" src="https://hits.sh/files.xanyi.eu.org.svg?view=today-total&label=files">
+    </a>
+  </footer>
 </div>
 
 <script>
